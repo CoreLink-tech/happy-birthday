@@ -1,29 +1,31 @@
-const envelopeTrigger = document.querySelector("#envelopeTrigger");
-const openButton = document.querySelector("#openButton");
-const tapHint = document.querySelector("#tapHint");
-const letterSection = document.querySelector("#letterSection");
+const envelope = document.getElementById("envelope");
+const message = document.getElementById("message");
+const hint = document.getElementById("hint");
+const openButton = document.getElementById("open");
+const againButton = document.getElementById("again");
 
-let hasOpened = false;
+let opened = false;
 
-function openBirthdaySurprise() {
-  if (hasOpened) {
-    letterSection.scrollIntoView({ behavior: "smooth" });
+function openCard() {
+  if (opened) {
+    message.scrollIntoView({ behavior: "smooth" });
     return;
   }
 
-  hasOpened = true;
-  envelopeTrigger.classList.add("opening");
-  envelopeTrigger.disabled = true;
-  tapHint.textContent = "A little something, just for you…";
-  openButton.textContent = "Opening your surprise…";
-  openButton.disabled = true;
+  opened = true;
+  envelope.classList.add("open");
+  hint.textContent = "A little note, just for you";
+  openButton.textContent = "Your note is ready";
 
   window.setTimeout(() => {
-    letterSection.classList.add("visible");
-    letterSection.setAttribute("aria-hidden", "false");
-    letterSection.scrollIntoView({ behavior: "smooth", block: "start" });
+    message.classList.add("visible");
+    message.setAttribute("aria-hidden", "false");
+    message.scrollIntoView({ behavior: "smooth", block: "start" });
   }, 650);
 }
 
-envelopeTrigger.addEventListener("click", openBirthdaySurprise);
-openButton.addEventListener("click", openBirthdaySurprise);
+envelope.addEventListener("click", openCard);
+openButton.addEventListener("click", openCard);
+againButton.addEventListener("click", () => {
+  window.scrollTo({ top: 0, behavior: "smooth" });
+});

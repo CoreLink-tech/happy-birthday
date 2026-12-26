@@ -308,6 +308,57 @@
       animation: none;
     }
   }
+
+  /* Soundtrack */
+  .soundtrack {
+    margin: 36px auto 0;
+    max-width: 320px;
+    text-align: center;
+    padding: 18px 16px;
+    border: 1px solid var(--line);
+    background: rgba(255,253,249,0.7);
+  }
+  .soundtrack-label {
+    font-size: 9px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 8px;
+  }
+  .soundtrack-title {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 1.15rem;
+    font-weight: 500;
+    color: var(--ink);
+    margin-bottom: 4px;
+  }
+  .soundtrack-artist {
+    font-size: 12px;
+    color: var(--rose);
+    margin-bottom: 14px;
+  }
+  .soundtrack-links {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  .soundtrack-links a {
+    display: inline-block;
+    font-size: 11px;
+    letter-spacing: 0.04em;
+    color: var(--wine);
+    text-decoration: none;
+    border: 1px solid var(--wine);
+    padding: 8px 14px;
+    border-radius: 2px;
+    transition: background 0.2s, color 0.2s;
+  }
+  .soundtrack-links a:hover {
+    background: var(--wine);
+    color: #fff9f4;
+  }
+
 </style>
 </head>
 <body>
@@ -388,6 +439,17 @@
       </p>
 
       <p class="letter-sign">With care,<br>Someone who thinks the world of you</p>
+    </div>
+
+    
+    <div class="soundtrack">
+      <p class="soundtrack-label">Soundtrack</p>
+      <p class="soundtrack-title">Assurance</p>
+      <p class="soundtrack-artist">Davido</p>
+      <div class="soundtrack-links">
+        <a href="https://www.youtube.com/watch?v=ucVJrja8r6Q" target="_blank" rel="noopener noreferrer">Play on YouTube</a>
+        <a href="https://open.spotify.com/track/30R3wLDn7qc17sg9gE3Trr" target="_blank" rel="noopener noreferrer">Open in Spotify</a>
+      </div>
     </div>
 
     <p class="letter-footer">Made with care · 2026</p>

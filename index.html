@@ -10,38 +10,57 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
   <main>
-    <section class="opening" id="opening">
+    <section class="page" id="home" aria-labelledby="intro-title">
+      <div class="topline">A little something, just for you</div>
       <div class="intro">
-        <p class="eyebrow">A little something, just for you</p>
-        <h1>For <em>Chioma.</em></h1>
-        <p class="intro-copy">Some things are better opened slowly.<br>This one is just for you.</p>
+        <h1 id="intro-title">For <em>Chioma.</em></h1>
+        <p>Some things are better opened slowly.<br>This one is just for you.</p>
       </div>
-
-      <button class="envelope-trigger" id="envelopeTrigger" type="button" aria-label="Open Chioma's birthday envelope">
-        <img class="envelope" src="assets/envelope.png" alt="An ivory envelope tied with a dusty rose ribbon">
+      <button class="envelope-button" id="envelope" type="button" aria-label="Open the envelope" aria-controls="message">
+        <img class="envelope-photo" src="assets/envelope.svg" alt="An ivory envelope tied with a dusty rose organza ribbon">
       </button>
-      <p class="tap-hint" id="tapHint">Tap the envelope to open</p>
-      <button class="open-button" id="openButton" type="button">Open your surprise</button>
-      <p class="footer-note">Made with care · 2026</p>
+      <p class="hint" id="hint" aria-live="polite">Tap the envelope to open</p>
+      <button class="open-btn" id="open" type="button">Open your surprise</button>
+      <div class="foot">Made with care · 2026</div>
     </section>
 
-    <section class="letter-section" id="letterSection" aria-hidden="true">
-      <div class="letter-wrap">
-        <p class="eyebrow">Today is all about you</p>
-        <h2>Happy birthday,<br><em>Chioma Osilonya.</em></h2>
+    <section class="letter-section" id="message" aria-labelledby="birthday-title" aria-hidden="true">
+      <div class="inner">
+        <div class="smallcap">Today is all about you</div>
+        <h2 id="birthday-title">Happy birthday,<br><em>Chioma Osilonya.</em></h2>
         <article class="letter">
           <p>Dear Chioma,</p>
           <p>Today is a reminder that the world became a little more special the day you arrived in it. I hope this new chapter brings you genuine happiness, beautiful surprises, answered prayers, and countless reasons to smile.</p>
-          <p>May you keep growing into everything you dream of becoming. May the people around you celebrate you, support you, and remind you how much you matter.</p>
+          <p>May you keep growing into everything you dream of becoming. May the people around you celebrate you, support you, and remind you how much you matter. And when life gets busy, I hope you never forget to make room for the things that make you happy.</p>
           <p>Here's to more laughter, more wins, unforgettable memories, and a year that treats you kindly.</p>
-          <p class="signature">With warm wishes, always.</p>
+          <p class="sign">With warm wishes, always.</p>
         </article>
+
+        <div class="memory">
+          <div class="smallcap">The moments worth keeping</div>
+          <h3>A little space for<br>your memories.</h3>
+          <p>These spaces are ready for photographs you want to share with her.</p>
+          <div class="slots">
+            <div class="slot">A favourite memory</div>
+            <div class="slot">A day to remember</div>
+            <div class="slot">The candid moments</div>
+            <div class="slot">More memories ahead</div>
+          </div>
+        </div>
+
+        <div class="last">
+          <div class="smallcap">One last thing</div>
+          <h3>May this year be<br><em>beautiful to you.</em></h3>
+          <p>May it bring you peace, new opportunities, good people, and moments that remind you how lovely life can be.</p>
+          <button class="again" id="again" type="button">Read it again</button>
+        </div>
+        <div class="footer">A BIRTHDAY NOTE FOR CHIOMA OSILONYA</div>
       </div>
     </section>
   </main>
-  <script src="script.js"></script>
 </body>
 </html>

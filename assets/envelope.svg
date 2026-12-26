@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-labelledby="title desc">
+<title id="title">Ivory envelope with dusty rose ribbon</title>
+<desc id="desc">A horizontal cream paper envelope tied with a sheer dusty rose bow with burgundy edging, isolated on a transparent background.</desc>
+<defs>
+ <linearGradient id="paper" x1="0" y1="0" x2=".9" y2="1"><stop stop-color="#fffaf0"/><stop offset=".55" stop-color="#eee5d7"/><stop offset="1" stop-color="#e3d7c8"/></linearGradient>
+ <linearGradient id="flap" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fffdf6"/><stop offset="1" stop-color="#e8ddcf"/></linearGradient>
+ <linearGradient id="ribbon" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e9b9c1" stop-opacity=".78"/><stop offset=".48" stop-color="#c98796" stop-opacity=".88"/><stop offset="1" stop-color="#a85f70" stop-opacity=".76"/></linearGradient>
+ <filter id="shadow" x="-20%" y="-25%" width="140%" height="160%"><feGaussianBlur stdDeviation="13"/></filter>
+</defs>
+<ellipse cx="450" cy="465" rx="345" ry="34" fill="#5d4140" opacity=".15" filter="url(#shadow)"/>
+<path d="M105 154 Q105 136 125 136 H775 Q795 136 795 156 V422 Q795 442 775 442 H125 Q105 442 105 422Z" fill="url(#paper)" stroke="#d5c8b8" stroke-width="3"/>
+<path d="M108 158 L450 365 L792 158" fill="none" stroke="#d2c4b5" stroke-width="3" opacity=".8"/>
+<path d="M108 420 L344 263 M792 420 L556 263" fill="none" stroke="#d8cbbb" stroke-width="2" opacity=".65"/>
+<path d="M106 157 Q106 137 127 137 H773 Q794 137 794 157 L450 365Z" fill="url(#flap)" stroke="#d8cbbb" stroke-width="2"/>
+<path d="M106 157 L450 365 L794 157" fill="none" stroke="#d0c2b2" stroke-width="2"/>
+<path d="M420 140 C425 225 425 330 430 437 L476 437 C470 330 470 225 475 140Z" fill="url(#ribbon)" stroke="#884b5b" stroke-width="5"/>
+<path d="M107 278 C245 278 335 282 432 292 L432 335 C330 325 230 321 107 322Z" fill="url(#ribbon)" stroke="#884b5b" stroke-width="5" opacity=".9"/>
+<path d="M470 292 C590 281 688 278 793 278 L793 322 C670 321 573 325 470 335Z" fill="url(#ribbon)" stroke="#884b5b" stroke-width="5" opacity=".9"/>
+<path d="M449 284 C363 186 284 145 263 195 C245 238 340 301 445 315 C391 258 337 216 306 210" fill="url(#ribbon)" stroke="#884b5b" stroke-width="7" stroke-linejoin="round"/>
+<path d="M455 284 C535 178 633 147 650 199 C665 245 557 302 458 316 C510 258 575 216 609 210" fill="url(#ribbon)" stroke="#884b5b" stroke-width="7" stroke-linejoin="round"/>
+<path d="M440 303 C362 340 318 395 347 415 C373 433 423 371 454 323 C438 377 432 425 455 435 C482 445 491 374 466 319" fill="url(#ribbon)" stroke="#884b5b" stroke-width="7" stroke-linejoin="round"/>
+<path d="M465 302 C542 340 588 395 560 415 C534 433 484 371 452 323 C470 377 476 425 453 435" fill="url(#ribbon)" stroke="#884b5b" stroke-width="7" stroke-linejoin="round"/>
+<path d="M450 265 C420 276 416 309 448 323 C482 311 482 280 450 265Z" fill="#b87585" stroke="#884b5b" stroke-width="6"/>
+<path d="M444 275 C421 223 385 191 350 177 M459 276 C488 226 535 191 574 177" fill="none" stroke="#f4d5da" stroke-width="5" opacity=".55"/>
+<path d="M130 282 C225 285 322 290 415 301 M485 301 C594 289 695 285 770 282" fill="none" stroke="#f5d7dc" stroke-width="4" opacity=".6"/>
+</svg>
